@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Why do we feel watched?</title>
+  <style>
+    body { background:#0e0e0e; color:#eaeaea; font-family: Georgia, serif; max-width:700px; margin:50px auto; line-height:1.6; }
+    h1 { font-size:2rem; margin-bottom:20px; }
+    p { margin-bottom:20px; }
+    .fade { color:#888; font-size:0.9rem; margin-top:40px; }
+  </style>
+</head>
+<body>
+  <h1>Why do we feel watched?</h1>
+
+  <p>People often describe the feeling that someone is watching them.</p>
+
+  <p>In psychology, this is called a <em>hypervigilant response</em> — the brain searching for danger even when none is there.</p>
+
+  <p>A misplaced object, a creak in the floor, a shadow in the corner — these are simple triggers.  
+  Our minds fill the gaps.</p>
+
+  <p>There are no hidden watchers.<br>
+  There is no one taking things from your room.<br>
+  It’s only coincidence.</p>
+
+  <p>The feeling fades.<br>
+  Eventually.</p>
+
+  <div class="fade">Document uploaded: 23.09.2025</div>
+</body>
+</html>
